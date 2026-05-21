@@ -1,0 +1,44 @@
+# ========== 敏感配置 ==========
+config.ini
+
+# ========== Python 缓存 ==========
+__pycache__/
+*.pyc
+*.pyo
+*.so
+
+# ========== macOS 系统文件 ==========
+.DS_Store
+
+# ========== 日志 ==========
+logs/
+*.log
+
+# ========== IDE 配置 ==========
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ========== 大型模型文件 (可能数 GB) ==========
+**/*.bin
+**/*.pt
+**/*.pth
+**/*.safetensors
+**/*.onnx
+
+# ========== BERT 训练结果 ==========
+rag_qa/core/bert_results/
+rag_qa/core/bert_logs/
+rag_qa/core/bert_query_classifier/*.safetensors
+rag_qa/core/bert_query_classifier/*.json
+
+# ========== 数据文件 ==========
+rag_qa/data/ai_data/*.pdf
+rag_qa/data/ai_data/*.pptx
+rag_qa/data/ai_data/*.docx
+rag_qa/data/test_data/
+
+# ========== 环境变量 ==========
+.env
+*.env.local
